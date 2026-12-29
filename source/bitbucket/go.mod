@@ -3,7 +3,7 @@ module github.com/golang-migrate/migrate/source/bitbucket/v5
 go 1.26.0
 
 require (
-	github.com/ktrysmt/go-bitbucket v0.10.0
+	github.com/ktrysmt/go-bitbucket v0.12.0
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
 )
 
