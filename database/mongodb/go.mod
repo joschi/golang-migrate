@@ -3,7 +3,7 @@ module github.com/golang-migrate/migrate/database/mongodb/v5
 go 1.26
 
 require (
-	github.com/cenkalti/backoff/v7 v7.0.3
+	github.com/cenkalti/backoff/v7 v7.1.5
 	go.mongodb.org/mongo-driver/v2 v2.11.0
 )
 
