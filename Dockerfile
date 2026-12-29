@@ -16,7 +16,7 @@ RUN go work sync
 
 RUN make build-docker
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
