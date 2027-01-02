@@ -60,7 +60,7 @@ jobs:
       # The workspace stays active: it is what resolves the intra-repo
       # dependencies while the v5 tags do not exist yet.
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.16.0
           working-directory: ${{ matrix.module }}
