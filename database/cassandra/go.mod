@@ -2,7 +2,7 @@ module github.com/golang-migrate/migrate/database/cassandra/v5
 
 go 1.26
 
-require github.com/apache/cassandra-gocql-driver/v2 v2.1.2
+require github.com/apache/cassandra-gocql-driver/v2 v2.2.0
 
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
