@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	cloud.google.com/go/spanner v1.96.2
 	github.com/stretchr/testify v1.12.1
-	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0
+	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
 )
